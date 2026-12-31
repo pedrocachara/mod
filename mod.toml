@@ -1,0 +1,4 @@
+id = "splitscreen_coop"
+display_name = "Split Screen Co-op"
+version = "0.2.0"
+plugin = "splitscreen_coop.dll"

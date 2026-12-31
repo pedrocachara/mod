@@ -1,0 +1,11 @@
+[package]
+name = "splitscreen_coop"
+version = "0.2.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+nams_sdk = { git = "https://github.com/Vluurie/nams-sdk", branch = "main" }
+nierbindings = { git = "https://github.com/Vluurie/nams-sdk", branch = "main" }
